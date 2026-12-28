@@ -16,6 +16,8 @@ class Livmo < Formula
     ENV.prepend_path "PATH", Formula["go"].opt_bin
     ENV.prepend_path "PATH", Formula["pkgconf"].opt_bin
     ENV.prepend_path "PKG_CONFIG_PATH", Formula["libusb"].opt_lib/"pkgconfig"
+    # Homebrew's superenv forces "local", but tailnet/go.mod can require a newer Go patch release.
+    ENV["GOTOOLCHAIN"] = "auto"
 
     system bun, "install", "--frozen-lockfile"
     system bun, "run", "build:package"
