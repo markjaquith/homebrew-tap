@@ -1,6 +1,9 @@
 class Livmo < Formula
   desc "Local web app and CLI for printing DYMO labels"
   homepage "https://github.com/markjaquith/livmo"
+  url "https://github.com/markjaquith/livmo/archive/refs/tags/v0.1.0.tar.gz"
+  sha256 "003d9343f8977f7101ba8a30762284cb08256f14eb248f5ef7da46e87d1da3f4"
+
   head "https://github.com/markjaquith/livmo.git", branch: "main"
 
   depends_on "go" => :build
