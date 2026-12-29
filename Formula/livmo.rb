@@ -5,13 +5,13 @@ class Livmo < Formula
 
   depends_on "go" => :build
   depends_on "pkgconf" => :build
+  depends_on "bun"
   depends_on "librsvg"
   depends_on "libusb"
   depends_on :macos
-  depends_on "oven-sh/bun/bun"
 
   def install
-    bun = Formula["oven-sh/bun/bun"].opt_bin/"bun"
+    bun = Formula["bun"].opt_bin/"bun"
     ENV.prepend_path "PATH", bun.dirname
     ENV.prepend_path "PATH", Formula["go"].opt_bin
     ENV.prepend_path "PATH", Formula["pkgconf"].opt_bin
