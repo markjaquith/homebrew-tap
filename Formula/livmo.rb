@@ -74,7 +74,7 @@ class Livmo < Formula
       Logs: #{var}/log/livmo/
 
       Run livmo backup before upgrading. Stop the service, run
-      brew upgrade --fetch-HEAD livmo, then start it again in the same mode.
+      brew upgrade #{"--fetch-HEAD " if build.head?}livmo, then start it again in the same mode.
       Config and data persist across upgrades; rolling back the formula
       does not restore the database.
     EOS
