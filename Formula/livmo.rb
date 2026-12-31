@@ -1,8 +1,8 @@
 class Livmo < Formula
   desc "Local web app and CLI for printing DYMO labels"
   homepage "https://github.com/markjaquith/livmo"
-  url "https://github.com/markjaquith/livmo/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "003d9343f8977f7101ba8a30762284cb08256f14eb248f5ef7da46e87d1da3f4"
+  url "https://github.com/markjaquith/livmo/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "e2b177265b14c99f02e1cc833efe6d069dd611721b018af75bc184c7c45d8897"
 
   head "https://github.com/markjaquith/livmo.git", branch: "main"
 
